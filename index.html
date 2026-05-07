@@ -1,141 +1,668 @@
-export default function BikeAdvertorialPage() {
-  return (
-    <div className="bg-white text-gray-900 min-h-screen font-sans">
-      {/* Hero Section */}
-      <section className="bg-black text-white py-16 px-6">
-        <div className="max-w-5xl mx-auto grid md:grid-cols-2 gap-10 items-center">
-          <div>
-            <p className="uppercase tracking-widest text-sm text-gray-400 mb-4">
-              Trending E-Bike Story
-            </p>
-            <h1 className="text-5xl font-bold leading-tight mb-6">
-              Why Thousands of Riders Are Switching to Smart E-Bikes in 2026
-            </h1>
-            <p className="text-lg text-gray-300 mb-8">
-              Discover the lightweight electric bicycle designed for city rides,
-              long-distance comfort, and powerful performance.
-            </p>
-            <button className="bg-white text-black px-6 py-3 rounded-2xl font-semibold shadow-lg hover:scale-105 transition-transform">
-              Shop Now
-            </button>
-          </div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>RideX E-Bike</title>
 
-          <div>
-            <img
-              src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?q=80&w=1200&auto=format&fit=crop"
-              alt="Modern electric bike"
-              className="rounded-3xl shadow-2xl w-full h-[420px] object-cover"
-            />
-          </div>
-        </div>
-      </section>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-      {/* Story Section */}
-      <section className="py-16 px-6 bg-gray-50">
-        <div className="max-w-4xl mx-auto">
-          <h2 className="text-4xl font-bold mb-6">
-            The Urban Mobility Revolution
-          </h2>
+<style>
 
-          <p className="text-lg leading-8 text-gray-700 mb-6">
-            Traffic is getting worse, fuel prices keep increasing, and people are
-            searching for smarter transportation alternatives. That’s why electric
-            bicycles are becoming one of the fastest-growing mobility trends around
-            the world.
-          </p>
-
-          <p className="text-lg leading-8 text-gray-700 mb-6">
-            The newest generation of e-bikes combines powerful motors, long battery
-            life, lightweight aluminum frames, and stylish design. Riders can travel
-            farther with less effort while enjoying a smoother and healthier commute.
-          </p>
-
-          <div className="grid md:grid-cols-3 gap-6 mt-10">
-            <div className="bg-white rounded-2xl p-6 shadow-md">
-              <h3 className="text-2xl font-bold mb-2">80km Range</h3>
-              <p className="text-gray-600">
-                Extended battery performance for daily commuting and weekend rides.
-              </p>
-            </div>
-
-            <div className="bg-white rounded-2xl p-6 shadow-md">
-              <h3 className="text-2xl font-bold mb-2">Fast Charging</h3>
-              <p className="text-gray-600">
-                Fully recharge your bike in just a few hours.
-              </p>
-            </div>
-
-            <div className="bg-white rounded-2xl p-6 shadow-md">
-              <h3 className="text-2xl font-bold mb-2">Smart Display</h3>
-              <p className="text-gray-600">
-                Monitor speed, battery level, and distance in real time.
-              </p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Image Banner */}
-      <section className="py-10 px-6">
-        <div className="max-w-6xl mx-auto">
-          <img
-            src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?q=80&w=1400&auto=format&fit=crop"
-            alt="Bike riding"
-            className="rounded-3xl shadow-xl w-full h-[500px] object-cover"
-          />
-        </div>
-      </section>
-
-      {/* Testimonials */}
-      <section className="py-16 px-6 bg-gray-100">
-        <div className="max-w-5xl mx-auto text-center">
-          <h2 className="text-4xl font-bold mb-12">
-            What Customers Are Saying
-          </h2>
-
-          <div className="grid md:grid-cols-3 gap-8">
-            <div className="bg-white p-6 rounded-2xl shadow-lg">
-              <p className="text-gray-700 mb-4 italic">
-                “I replaced my car for city commuting. It’s faster, cheaper, and way
-                more fun.”
-              </p>
-              <h4 className="font-bold">Michael R.</h4>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl shadow-lg">
-              <p className="text-gray-700 mb-4 italic">
-                “The battery lasts all week for my work commute. Incredible value.”
-              </p>
-              <h4 className="font-bold">Sarah T.</h4>
-            </div>
-
-            <div className="bg-white p-6 rounded-2xl shadow-lg">
-              <p className="text-gray-700 mb-4 italic">
-                “Comfortable, modern, and very powerful uphill. Highly recommended.”
-              </p>
-              <h4 className="font-bold">Daniel K.</h4>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* CTA Section */}
-      <section className="bg-black text-white py-20 px-6 text-center">
-        <div className="max-w-3xl mx-auto">
-          <h2 className="text-5xl font-bold mb-6">
-            Ready to Upgrade Your Ride?
-          </h2>
-
-          <p className="text-xl text-gray-300 mb-8">
-            Join thousands of riders already experiencing the future of urban
-            transportation.
-          </p>
-
-          <button className="bg-white text-black px-8 py-4 rounded-2xl text-lg font-bold shadow-xl hover:scale-105 transition-transform">
-            Get Yours Today
-          </button>
-        </div>
-      </section>
-    </div>
-  );
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
 }
+
+body{
+font-family:'Inter',sans-serif;
+background:#fff;
+color:#111;
+line-height:1.6;
+}
+
+/* TOP BAR */
+
+.topbar{
+background:#050816;
+color:#fff;
+padding:10px 40px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+font-size:14px;
+}
+
+.top-right{
+display:flex;
+gap:25px;
+}
+
+/* NAVBAR */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:22px 50px;
+border-bottom:1px solid #eee;
+background:#fff;
+position:sticky;
+top:0;
+z-index:1000;
+}
+
+.logo{
+font-size:36px;
+font-weight:800;
+}
+
+.logo span{
+color:#ff2020;
+}
+
+.nav-links{
+display:flex;
+gap:35px;
+font-weight:600;
+color:#222;
+}
+
+.nav-links a{
+text-decoration:none;
+color:#222;
+transition:0.3s;
+}
+
+.nav-links a:hover{
+color:#ff2020;
+}
+
+.shop-btn{
+background:#ff2020;
+color:#fff;
+padding:14px 28px;
+border:none;
+border-radius:10px;
+font-weight:700;
+cursor:pointer;
+font-size:15px;
+}
+
+/* HERO */
+
+.hero{
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:80px 70px;
+gap:60px;
+background:#fafafa;
+}
+
+.hero-left{
+flex:1;
+}
+
+.badge{
+color:#ff2020;
+font-weight:700;
+margin-bottom:18px;
+font-size:14px;
+letter-spacing:1px;
+}
+
+.hero h1{
+font-size:72px;
+line-height:1.1;
+font-weight:800;
+margin-bottom:30px;
+}
+
+.hero p{
+font-size:22px;
+color:#555;
+margin-bottom:35px;
+max-width:700px;
+}
+
+.hero-buttons{
+display:flex;
+gap:20px;
+align-items:center;
+}
+
+.primary-btn{
+background:#ff2020;
+color:#fff;
+padding:18px 34px;
+border:none;
+border-radius:12px;
+font-size:16px;
+font-weight:700;
+cursor:pointer;
+}
+
+.secondary-btn{
+background:#fff;
+padding:18px 30px;
+border-radius:12px;
+border:1px solid #ddd;
+font-weight:700;
+cursor:pointer;
+}
+
+.hero-right{
+flex:1;
+}
+
+.hero-right img{
+width:100%;
+border-radius:30px;
+object-fit:cover;
+box-shadow:0 20px 50px rgba(0,0,0,0.15);
+}
+
+/* STATS */
+
+.stats{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+background:#071224;
+color:#fff;
+margin:60px 70px;
+border-radius:25px;
+padding:45px;
+text-align:center;
+}
+
+.stats h2{
+font-size:42px;
+margin-bottom:10px;
+}
+
+.stats p{
+color:#ccc;
+}
+
+/* FEATURES */
+
+.section{
+padding:90px 70px;
+}
+
+.section-title{
+font-size:54px;
+font-weight:800;
+margin-bottom:18px;
+}
+
+.section-subtitle{
+font-size:20px;
+color:#666;
+margin-bottom:50px;
+max-width:700px;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:25px;
+}
+
+.card{
+background:#fff;
+border-radius:22px;
+overflow:hidden;
+box-shadow:0 8px 25px rgba(0,0,0,0.08);
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card img{
+width:100%;
+height:250px;
+object-fit:cover;
+}
+
+.card-content{
+padding:25px;
+}
+
+.card h3{
+font-size:26px;
+margin-bottom:15px;
+}
+
+.card p{
+color:#666;
+}
+
+/* REVIEWS */
+
+.reviews{
+background:#fafafa;
+padding:90px 70px;
+}
+
+.review-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:25px;
+}
+
+.review{
+background:#fff;
+padding:35px;
+border-radius:25px;
+box-shadow:0 8px 20px rgba(0,0,0,0.06);
+}
+
+.stars{
+color:#ffb400;
+font-size:22px;
+margin-bottom:15px;
+}
+
+.review-text{
+font-size:20px;
+margin-bottom:25px;
+color:#222;
+}
+
+.user{
+display:flex;
+align-items:center;
+gap:15px;
+}
+
+.user img{
+width:55px;
+height:55px;
+border-radius:50%;
+object-fit:cover;
+}
+
+.user h4{
+font-size:18px;
+}
+
+.user span{
+color:#777;
+font-size:14px;
+}
+
+/* FOOTER */
+
+.footer{
+background:#071224;
+color:#fff;
+padding:60px 70px;
+margin-top:80px;
+}
+
+.footer-grid{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:40px;
+}
+
+.footer h3{
+margin-bottom:20px;
+font-size:22px;
+}
+
+.footer p,
+.footer a{
+color:#bbb;
+text-decoration:none;
+margin-bottom:10px;
+display:block;
+}
+
+.copyright{
+text-align:center;
+margin-top:50px;
+color:#777;
+}
+
+/* MOBILE */
+
+@media(max-width:1000px){
+
+.hero{
+flex-direction:column;
+padding:50px 25px;
+}
+
+.hero h1{
+font-size:48px;
+}
+
+.stats{
+grid-template-columns:repeat(2,1fr);
+gap:30px;
+}
+
+.cards{
+grid-template-columns:1fr;
+}
+
+.review-grid{
+grid-template-columns:1fr;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
+}
+
+.nav-links{
+display:none;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- TOPBAR -->
+
+<div class="topbar">
+<div>🔥 TRENDING: The #1 E-Bike Choice in 2026</div>
+
+<div class="top-right">
+<div>🚚 Free Shipping</div>
+<div>🛡 2 Year Warranty</div>
+<div>🔄 30-Day Trial</div>
+</div>
+</div>
+
+<!-- NAVBAR -->
+
+<div class="navbar">
+
+<div class="logo">
+Ride<span>X</span>
+</div>
+
+<div class="nav-links">
+<a href="#">E-Bikes</a>
+<a href="#">Accessories</a>
+<a href="#">Reviews</a>
+<a href="#">Blog</a>
+<a href="#">Support</a>
+</div>
+
+<button class="shop-btn">
+SHOP NOW
+</button>
+
+</div>
+
+<!-- HERO -->
+
+<section class="hero">
+
+<div class="hero-left">
+
+<div class="badge">
+TRENDING E-BIKE STORY
+</div>
+
+<h1>
+Why Thousands of Riders Are Switching to Smart E-Bikes in 2026
+</h1>
+
+<p>
+Discover the lightweight electric bicycle designed for city rides,
+long-distance comfort, and powerful performance.
+</p>
+
+<div class="hero-buttons">
+<button class="primary-btn">SHOP E-BIKES</button>
+<button class="secondary-btn">WATCH VIDEO</button>
+</div>
+
+</div>
+
+<div class="hero-right">
+
+<img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?q=80&w=1600&auto=format&fit=crop" alt="Ebike">
+
+</div>
+
+</section>
+
+<!-- STATS -->
+
+<section class="stats">
+
+<div>
+<h2>50K+</h2>
+<p>Happy Riders</p>
+</div>
+
+<div>
+<h2>4.9/5</h2>
+<p>Average Rating</p>
+</div>
+
+<div>
+<h2>120+</h2>
+<p>Countries</p>
+</div>
+
+<div>
+<h2>2 Years</h2>
+<p>Warranty</p>
+</div>
+
+</section>
+
+<!-- FEATURES -->
+
+<section class="section">
+
+<h2 class="section-title">
+Designed For Every Journey
+</h2>
+
+<p class="section-subtitle">
+Whether commuting through the city or exploring long distances,
+our e-bikes deliver power, comfort, and reliability.
+</p>
+
+<div class="cards">
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1558980394-df30ba405744?q=80&w=1200&auto=format&fit=crop">
+
+<div class="card-content">
+<h3>Powerful Motor</h3>
+
+<p>
+High-performance motor delivers incredible acceleration
+and smooth riding experience.
+</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=1200&auto=format&fit=crop">
+
+<div class="card-content">
+<h3>Long Battery Life</h3>
+
+<p>
+Up to 100KM range on a single charge
+for everyday commuting and travel.
+</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?q=80&w=1200&auto=format&fit=crop">
+
+<div class="card-content">
+<h3>Lightweight Frame</h3>
+
+<p>
+Built using durable aluminium alloy
+for maximum portability and comfort.
+</p>
+</div>
+
+</div>
+
+<div class="card">
+
+<img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?q=80&w=1200&auto=format&fit=crop">
+
+<div class="card-content">
+<h3>Advanced Brakes</h3>
+
+<p>
+Responsive braking system ensures
+safety in all weather conditions.
+</p>
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- REVIEWS -->
+
+<section class="reviews">
+
+<h2 class="section-title">
+What Riders Are Saying
+</h2>
+
+<div class="review-grid">
+
+<div class="review">
+
+<div class="stars">★★★★★</div>
+
+<div class="review-text">
+“The best e-bike I’ve ever owned.
+Smooth, powerful, and perfect for my daily commute.”
+</div>
+
+<div class="user">
+
+<img src="https://randomuser.me/api/portraits/men/32.jpg">
+
+<div>
+<h4>Michael T.</h4>
+<span>New York, USA</span>
+</div>
+
+</div>
+
+</div>
+
+<div class="review">
+
+<div class="stars">★★★★★</div>
+
+<div class="review-text">
+“I can ride for hours without getting tired.
+The battery life is absolutely incredible.”
+</div>
+
+<div class="user">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+<div>
+<h4>Sophia L.</h4>
+<span>London, UK</span>
+</div>
+
+</div>
+
+</div>
+
+<div class="review">
+
+<div class="stars">★★★★★</div>
+
+<div class="review-text">
+“Excellent build quality and amazing customer service.
+Highly recommended!”
+</div>
+
+<div class="user">
+
+<img src="https://randomuser.me/api/portraits/men/75.jpg">
+
+<div>
+<h4>David K.</h4>
+<span>Sydney, Australia</span>
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="footer">
+
+<div class="footer-grid">
+
+<div>
+<h3>RideX</h3>
+<p>The future of electric mobility.</p>
+</div>
+
+<div>
+<h3>Company</h3>
+<a href="#">About Us</a>
+<a href="#">Careers</a>
+<a href="#">Contact</a>
+</div>
+
+<div>
+<h3>Support</h3>
+<a href="#">Help Center</a>
+<a href="#">Shipping</a>
+<a href="#">Returns</a>
+</div>
+
+<div>
+<h3>Follow Us</h3>
+<a href="#">Instagram</a>
+<a href="#">Facebook</a>
+<a href="#">TikTok</a>
+</div>
+
+</div>
+
+<div class="copyright">
+© 2026 RideX. All rights reserved.
+</div>
+
+</footer>
+
+</body>
+</html>
