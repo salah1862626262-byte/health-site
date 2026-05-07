@@ -3,7 +3,8 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>RideX E-Bike</title>
+
+<title>Protect Your Property Before It's Too Late</title>
 
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
@@ -17,26 +18,22 @@ box-sizing:border-box;
 
 body{
 font-family:'Inter',sans-serif;
-background:#fff;
+background:#ffffff;
 color:#111;
+overflow-x:hidden;
 line-height:1.6;
 }
 
 /* TOP BAR */
 
 .topbar{
-background:#050816;
+background:#d90000;
 color:#fff;
-padding:10px 40px;
-display:flex;
-justify-content:space-between;
-align-items:center;
+padding:10px 20px;
+text-align:center;
+font-weight:700;
 font-size:14px;
-}
-
-.top-right{
-display:flex;
-gap:25px;
+letter-spacing:0.5px;
 }
 
 /* NAVBAR */
@@ -45,49 +42,53 @@ gap:25px;
 display:flex;
 justify-content:space-between;
 align-items:center;
-padding:22px 50px;
-border-bottom:1px solid #eee;
+padding:22px 60px;
 background:#fff;
+border-bottom:1px solid #eee;
 position:sticky;
 top:0;
-z-index:1000;
+z-index:999;
 }
 
 .logo{
-font-size:36px;
+font-size:34px;
 font-weight:800;
 }
 
 .logo span{
-color:#ff2020;
+color:#d90000;
 }
 
 .nav-links{
 display:flex;
 gap:35px;
 font-weight:600;
-color:#222;
 }
 
 .nav-links a{
 text-decoration:none;
-color:#222;
+color:#111;
 transition:0.3s;
 }
 
 .nav-links a:hover{
-color:#ff2020;
+color:#d90000;
 }
 
-.shop-btn{
-background:#ff2020;
+.buy-btn{
+background:#d90000;
 color:#fff;
 padding:14px 28px;
 border:none;
-border-radius:10px;
+border-radius:12px;
 font-weight:700;
-cursor:pointer;
 font-size:15px;
+cursor:pointer;
+transition:0.3s;
+}
+
+.buy-btn:hover{
+transform:scale(1.05);
 }
 
 /* HERO */
@@ -96,8 +97,8 @@ font-size:15px;
 display:flex;
 align-items:center;
 justify-content:space-between;
+gap:70px;
 padding:80px 70px;
-gap:60px;
 background:#fafafa;
 }
 
@@ -106,16 +107,19 @@ flex:1;
 }
 
 .badge{
-color:#ff2020;
+display:inline-block;
+background:#ffe7e7;
+color:#d90000;
+padding:10px 18px;
+border-radius:40px;
+font-size:13px;
 font-weight:700;
-margin-bottom:18px;
-font-size:14px;
-letter-spacing:1px;
+margin-bottom:25px;
 }
 
 .hero h1{
-font-size:72px;
-line-height:1.1;
+font-size:68px;
+line-height:1.05;
 font-weight:800;
 margin-bottom:30px;
 }
@@ -130,27 +134,30 @@ max-width:700px;
 .hero-buttons{
 display:flex;
 gap:20px;
-align-items:center;
 }
 
 .primary-btn{
-background:#ff2020;
+background:#d90000;
 color:#fff;
 padding:18px 34px;
 border:none;
-border-radius:12px;
+border-radius:14px;
 font-size:16px;
 font-weight:700;
 cursor:pointer;
+text-decoration:none;
+display:inline-block;
 }
 
 .secondary-btn{
 background:#fff;
-padding:18px 30px;
-border-radius:12px;
+padding:18px 34px;
+border-radius:14px;
 border:1px solid #ddd;
 font-weight:700;
-cursor:pointer;
+text-decoration:none;
+color:#111;
+display:inline-block;
 }
 
 .hero-right{
@@ -160,30 +167,7 @@ flex:1;
 .hero-right img{
 width:100%;
 border-radius:30px;
-object-fit:cover;
-box-shadow:0 20px 50px rgba(0,0,0,0.15);
-}
-
-/* STATS */
-
-.stats{
-display:grid;
-grid-template-columns:repeat(4,1fr);
-background:#071224;
-color:#fff;
-margin:60px 70px;
-border-radius:25px;
-padding:45px;
-text-align:center;
-}
-
-.stats h2{
-font-size:42px;
-margin-bottom:10px;
-}
-
-.stats p{
-color:#ccc;
+box-shadow:0 20px 60px rgba(0,0,0,0.15);
 }
 
 /* FEATURES */
@@ -193,59 +177,114 @@ padding:90px 70px;
 }
 
 .section-title{
-font-size:54px;
+font-size:52px;
 font-weight:800;
-margin-bottom:18px;
+margin-bottom:20px;
+text-align:center;
 }
 
 .section-subtitle{
 font-size:20px;
 color:#666;
-margin-bottom:50px;
-max-width:700px;
+max-width:750px;
+margin:auto;
+text-align:center;
+margin-bottom:60px;
 }
 
-.cards{
+.features{
 display:grid;
-grid-template-columns:repeat(4,1fr);
-gap:25px;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
 }
 
-.card{
+.feature{
 background:#fff;
-border-radius:22px;
-overflow:hidden;
-box-shadow:0 8px 25px rgba(0,0,0,0.08);
+padding:35px;
+border-radius:25px;
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
+text-align:center;
 transition:0.3s;
 }
 
-.card:hover{
-transform:translateY(-10px);
+.feature:hover{
+transform:translateY(-8px);
 }
 
-.card img{
-width:100%;
-height:250px;
-object-fit:cover;
+.feature-icon{
+font-size:55px;
+margin-bottom:20px;
 }
 
-.card-content{
-padding:25px;
-}
-
-.card h3{
-font-size:26px;
+.feature h3{
+font-size:28px;
 margin-bottom:15px;
 }
 
-.card p{
+.feature p{
 color:#666;
+font-size:17px;
+}
+
+/* PRODUCT SECTION */
+
+.product-section{
+padding:90px 70px;
+background:#f7f7f7;
+}
+
+.product-container{
+display:flex;
+align-items:center;
+gap:60px;
+}
+
+.product-image{
+flex:1;
+}
+
+.product-image img{
+width:100%;
+border-radius:30px;
+}
+
+.product-content{
+flex:1;
+}
+
+.product-content h2{
+font-size:56px;
+line-height:1.1;
+margin-bottom:25px;
+}
+
+.product-content p{
+font-size:20px;
+color:#555;
+margin-bottom:30px;
+}
+
+.price{
+font-size:42px;
+font-weight:800;
+color:#d90000;
+margin-bottom:25px;
+}
+
+.product-btn{
+display:inline-block;
+background:#d90000;
+color:#fff;
+padding:20px 40px;
+border-radius:14px;
+text-decoration:none;
+font-size:18px;
+font-weight:700;
 }
 
 /* REVIEWS */
 
 .reviews{
-background:#fafafa;
 padding:90px 70px;
 }
 
@@ -259,19 +298,18 @@ gap:25px;
 background:#fff;
 padding:35px;
 border-radius:25px;
-box-shadow:0 8px 20px rgba(0,0,0,0.06);
+box-shadow:0 10px 30px rgba(0,0,0,0.08);
 }
 
 .stars{
+font-size:24px;
 color:#ffb400;
-font-size:22px;
-margin-bottom:15px;
+margin-bottom:18px;
 }
 
 .review-text{
-font-size:20px;
-margin-bottom:25px;
-color:#222;
+font-size:18px;
+margin-bottom:20px;
 }
 
 .user{
@@ -288,21 +326,53 @@ object-fit:cover;
 }
 
 .user h4{
-font-size:18px;
+font-size:17px;
 }
 
 .user span{
+font-size:13px;
 color:#777;
-font-size:14px;
+}
+
+/* CTA */
+
+.cta{
+background:#111827;
+padding:90px 20px;
+text-align:center;
+color:#fff;
+}
+
+.cta h2{
+font-size:60px;
+margin-bottom:25px;
+}
+
+.cta p{
+font-size:22px;
+max-width:700px;
+margin:auto;
+margin-bottom:35px;
+color:#ddd;
+}
+
+.cta-btn{
+display:inline-block;
+background:#d90000;
+color:#fff;
+padding:20px 45px;
+border-radius:14px;
+text-decoration:none;
+font-size:18px;
+font-weight:700;
 }
 
 /* FOOTER */
 
 .footer{
-background:#071224;
+background:#000;
 color:#fff;
 padding:60px 70px;
-margin-top:80px;
 }
 
 .footer-grid{
@@ -316,52 +386,105 @@ margin-bottom:20px;
 font-size:22px;
 }
 
-.footer p,
-.footer a{
+.footer a,
+.footer p{
+display:block;
 color:#bbb;
 text-decoration:none;
-margin-bottom:10px;
-display:block;
+margin-bottom:12px;
 }
 
 .copyright{
 text-align:center;
-margin-top:50px;
+margin-top:40px;
 color:#777;
 }
 
 /* MOBILE */
 
-@media(max-width:1000px){
+@media(max-width:900px){
+
+.nav-links{
+display:none;
+}
+
+.navbar{
+padding:18px 20px;
+}
+
+.logo{
+font-size:28px;
+}
 
 .hero{
 flex-direction:column;
-padding:50px 25px;
+padding:50px 20px;
 }
 
 .hero h1{
-font-size:48px;
+font-size:42px;
 }
 
-.stats{
-grid-template-columns:repeat(2,1fr);
-gap:30px;
+.hero p{
+font-size:18px;
 }
 
-.cards{
+.hero-buttons{
+flex-direction:column;
+}
+
+.primary-btn,
+.secondary-btn{
+width:100%;
+text-align:center;
+}
+
+.section{
+padding:60px 20px;
+}
+
+.section-title{
+font-size:38px;
+}
+
+.section-subtitle{
+font-size:17px;
+}
+
+.features{
 grid-template-columns:1fr;
+}
+
+.product-container{
+flex-direction:column;
+}
+
+.product-content h2{
+font-size:40px;
+}
+
+.product-content p{
+font-size:18px;
 }
 
 .review-grid{
 grid-template-columns:1fr;
 }
 
-.footer-grid{
-grid-template-columns:1fr;
+.cta h2{
+font-size:40px;
 }
 
-.nav-links{
-display:none;
+.cta p{
+font-size:18px;
+}
+
+.footer{
+padding:50px 20px;
+}
+
+.footer-grid{
+grid-template-columns:1fr;
 }
 
 }
@@ -371,16 +494,8 @@ display:none;
 
 <body>
 
-<!-- TOPBAR -->
-
 <div class="topbar">
-<div>🔥 TRENDING: The #1 E-Bike Choice in 2026</div>
-
-<div class="top-right">
-<div>🚚 Free Shipping</div>
-<div>🛡 2 Year Warranty</div>
-<div>🔄 30-Day Trial</div>
-</div>
+🚨 LIMITED STOCK AVAILABLE — ORDER TODAY BEFORE IT SELLS OUT
 </div>
 
 <!-- NAVBAR -->
@@ -388,20 +503,19 @@ display:none;
 <div class="navbar">
 
 <div class="logo">
-Ride<span>X</span>
+Afri<span>Shop</span>
 </div>
 
 <div class="nav-links">
-<a href="#">E-Bikes</a>
-<a href="#">Accessories</a>
+<a href="#">Home</a>
+<a href="#">Features</a>
 <a href="#">Reviews</a>
-<a href="#">Blog</a>
 <a href="#">Support</a>
 </div>
 
-<button class="shop-btn">
-SHOP NOW
-</button>
+<a href="https://afrishopootza.storeep.com/products/protect-your-property-before-its-too-late" class="buy-btn">
+BUY NOW
+</a>
 
 </div>
 
@@ -412,131 +526,125 @@ SHOP NOW
 <div class="hero-left">
 
 <div class="badge">
-TRENDING E-BIKE STORY
+🔥 TRENDING SECURITY PRODUCT
 </div>
 
 <h1>
-Why Thousands of Riders Are Switching to Smart E-Bikes in 2026
+Protect Your Property Before It's Too Late
 </h1>
 
 <p>
-Discover the lightweight electric bicycle designed for city rides,
-long-distance comfort, and powerful performance.
+Advanced smart protection system designed to keep your home,
+office, and valuables safe 24/7 with maximum reliability.
 </p>
 
 <div class="hero-buttons">
-<button class="primary-btn">SHOP E-BIKES</button>
-<button class="secondary-btn">WATCH VIDEO</button>
+
+<a href="https://afrishopootza.storeep.com/products/protect-your-property-before-its-too-late" class="primary-btn">
+ORDER NOW
+</a>
+
+<a href="#features" class="secondary-btn">
+LEARN MORE
+</a>
+
 </div>
 
 </div>
 
 <div class="hero-right">
 
-<img src="https://images.unsplash.com/photo-1511994298241-608e28f14fde?q=80&w=1600&auto=format&fit=crop" alt="Ebike">
+<img src="https://images.unsplash.com/photo-1558002038-1055907df827?q=80&w=1400&auto=format&fit=crop">
 
-</div>
-
-</section>
-
-<!-- STATS -->
-
-<section class="stats">
-
-<div>
-<h2>50K+</h2>
-<p>Happy Riders</p>
-</div>
-
-<div>
-<h2>4.9/5</h2>
-<p>Average Rating</p>
-</div>
-
-<div>
-<h2>120+</h2>
-<p>Countries</p>
-</div>
-
-<div>
-<h2>2 Years</h2>
-<p>Warranty</p>
 </div>
 
 </section>
 
 <!-- FEATURES -->
 
-<section class="section">
+<section class="section" id="features">
 
 <h2 class="section-title">
-Designed For Every Journey
+Why Customers Love It
 </h2>
 
 <p class="section-subtitle">
-Whether commuting through the city or exploring long distances,
-our e-bikes deliver power, comfort, and reliability.
+Premium protection technology trusted by thousands of customers worldwide.
+Fast setup, modern design, and powerful security performance.
 </p>
 
-<div class="cards">
+<div class="features">
 
-<div class="card">
+<div class="feature">
 
-<img src="https://images.unsplash.com/photo-1558980394-df30ba405744?q=80&w=1200&auto=format&fit=crop">
+<div class="feature-icon">🛡️</div>
 
-<div class="card-content">
-<h3>Powerful Motor</h3>
+<h3>Maximum Security</h3>
 
 <p>
-High-performance motor delivers incredible acceleration
-and smooth riding experience.
+Protect your home and valuables with advanced security features and real-time monitoring.
 </p>
-</div>
 
 </div>
 
-<div class="card">
+<div class="feature">
 
-<img src="https://images.unsplash.com/photo-1485965120184-e220f721d03e?q=80&w=1200&auto=format&fit=crop">
+<div class="feature-icon">⚡</div>
 
-<div class="card-content">
-<h3>Long Battery Life</h3>
+<h3>Fast Installation</h3>
 
 <p>
-Up to 100KM range on a single charge
-for everyday commuting and travel.
+Easy setup in minutes without complicated tools or professional installation.
 </p>
-</div>
 
 </div>
 
-<div class="card">
+<div class="feature">
 
-<img src="https://images.unsplash.com/photo-1507035895480-2b3156c31fc8?q=80&w=1200&auto=format&fit=crop">
+<div class="feature-icon">📱</div>
 
-<div class="card-content">
-<h3>Lightweight Frame</h3>
+<h3>Smart Control</h3>
 
 <p>
-Built using durable aluminium alloy
-for maximum portability and comfort.
+Monitor and control your security system directly from your smartphone anywhere.
 </p>
-</div>
 
 </div>
 
-<div class="card">
+</div>
 
-<img src="https://images.unsplash.com/photo-1541625602330-2277a4c46182?q=80&w=1200&auto=format&fit=crop">
+</section>
 
-<div class="card-content">
-<h3>Advanced Brakes</h3>
+<!-- PRODUCT -->
+
+<section class="product-section">
+
+<div class="product-container">
+
+<div class="product-image">
+
+<img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?q=80&w=1400&auto=format&fit=crop">
+
+</div>
+
+<div class="product-content">
+
+<h2>
+Smart Protection For Modern Homes
+</h2>
 
 <p>
-Responsive braking system ensures
-safety in all weather conditions.
+Get complete peace of mind with this modern protection solution.
+Perfect for apartments, houses, offices, and stores.
 </p>
+
+<div class="price">
+LIMITED OFFER
 </div>
+
+<a href="https://afrishopootza.storeep.com/products/protect-your-property-before-its-too-late" class="product-btn">
+SHOP NOW
+</a>
 
 </div>
 
@@ -549,7 +657,7 @@ safety in all weather conditions.
 <section class="reviews">
 
 <h2 class="section-title">
-What Riders Are Saying
+Customer Reviews
 </h2>
 
 <div class="review-grid">
@@ -559,8 +667,28 @@ What Riders Are Saying
 <div class="stars">★★★★★</div>
 
 <div class="review-text">
-“The best e-bike I’ve ever owned.
-Smooth, powerful, and perfect for my daily commute.”
+Amazing quality and very easy to use. I feel much safer now at home.
+</div>
+
+<div class="user">
+
+<img src="https://randomuser.me/api/portraits/women/44.jpg">
+
+<div>
+<h4>Sarah M.</h4>
+<span>Verified Buyer</span>
+</div>
+
+</div>
+
+</div>
+
+<div class="review">
+
+<div class="stars">★★★★★</div>
+
+<div class="review-text">
+Best purchase this year. Excellent protection and fast shipping.
 </div>
 
 <div class="user">
@@ -569,7 +697,7 @@ Smooth, powerful, and perfect for my daily commute.”
 
 <div>
 <h4>Michael T.</h4>
-<span>New York, USA</span>
+<span>Verified Buyer</span>
 </div>
 
 </div>
@@ -581,30 +709,7 @@ Smooth, powerful, and perfect for my daily commute.”
 <div class="stars">★★★★★</div>
 
 <div class="review-text">
-“I can ride for hours without getting tired.
-The battery life is absolutely incredible.”
-</div>
-
-<div class="user">
-
-<img src="https://randomuser.me/api/portraits/women/44.jpg">
-
-<div>
-<h4>Sophia L.</h4>
-<span>London, UK</span>
-</div>
-
-</div>
-
-</div>
-
-<div class="review">
-
-<div class="stars">★★★★★</div>
-
-<div class="review-text">
-“Excellent build quality and amazing customer service.
-Highly recommended!”
+Professional product with premium design. Works perfectly.
 </div>
 
 <div class="user">
@@ -613,7 +718,7 @@ Highly recommended!”
 
 <div>
 <h4>David K.</h4>
-<span>Sydney, Australia</span>
+<span>Verified Buyer</span>
 </div>
 
 </div>
@@ -624,6 +729,24 @@ Highly recommended!”
 
 </section>
 
+<!-- CTA -->
+
+<section class="cta">
+
+<h2>
+Secure Your Property Today
+</h2>
+
+<p>
+Don’t wait until it’s too late. Order now and protect what matters most.
+</p>
+
+<a href="https://afrishopootza.storeep.com/products/protect-your-property-before-its-too-late" class="cta-btn">
+GET YOURS NOW
+</a>
+
+</section>
+
 <!-- FOOTER -->
 
 <footer class="footer">
@@ -631,22 +754,22 @@ Highly recommended!”
 <div class="footer-grid">
 
 <div>
-<h3>RideX</h3>
-<p>The future of electric mobility.</p>
+<h3>AfriShop</h3>
+<p>Premium products for smart living.</p>
 </div>
 
 <div>
 <h3>Company</h3>
 <a href="#">About Us</a>
-<a href="#">Careers</a>
 <a href="#">Contact</a>
+<a href="#">Support</a>
 </div>
 
 <div>
-<h3>Support</h3>
-<a href="#">Help Center</a>
-<a href="#">Shipping</a>
-<a href="#">Returns</a>
+<h3>Policies</h3>
+<a href="#">Privacy Policy</a>
+<a href="#">Refund Policy</a>
+<a href="#">Terms of Service</a>
 </div>
 
 <div>
@@ -659,126 +782,10 @@ Highly recommended!”
 </div>
 
 <div class="copyright">
-© 2026 RideX. All rights reserved.
+© 2026 AfriShop. All Rights Reserved.
 </div>
 
 </footer>
 
 </body>
 </html>
-/* MOBILE OPTIMIZATION */
-
-@media screen and (max-width:768px){
-
-.topbar{
-padding:10px 15px;
-font-size:11px;
-flex-direction:column;
-gap:8px;
-text-align:center;
-}
-
-.top-right{
-gap:12px;
-flex-wrap:wrap;
-justify-content:center;
-}
-
-.navbar{
-padding:15px 20px;
-}
-
-.logo{
-font-size:28px;
-}
-
-.shop-btn{
-padding:10px 18px;
-font-size:13px;
-}
-
-.hero{
-padding:40px 20px;
-gap:35px;
-}
-
-.hero h1{
-font-size:38px;
-line-height:1.2;
-}
-
-.hero p{
-font-size:17px;
-}
-
-.hero-buttons{
-flex-direction:column;
-align-items:stretch;
-}
-
-.primary-btn,
-.secondary-btn{
-width:100%;
-}
-
-.hero-right img{
-border-radius:18px;
-}
-
-.stats{
-grid-template-columns:1fr 1fr;
-padding:25px;
-margin:30px 20px;
-gap:20px;
-}
-
-.stats h2{
-font-size:28px;
-}
-
-.section{
-padding:60px 20px;
-}
-
-.section-title{
-font-size:36px;
-}
-
-.section-subtitle{
-font-size:17px;
-}
-
-.cards{
-grid-template-columns:1fr;
-}
-
-.card img{
-height:220px;
-}
-
-.review-grid{
-grid-template-columns:1fr;
-}
-
-.review{
-padding:25px;
-}
-
-.review-text{
-font-size:17px;
-}
-
-.footer{
-padding:50px 20px;
-}
-
-.footer-grid{
-grid-template-columns:1fr;
-gap:30px;
-}
-
-.copyright{
-font-size:13px;
-}
-
-}
